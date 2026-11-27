@@ -1,7 +1,7 @@
 {
   "firstLayout": "Overworld",
   "gdVersion": {
-    "build": 236,
+    "build": 237,
     "major": 5,
     "minor": 5,
     "revision": 0
@@ -24,7 +24,7 @@
     "author": "",
     "windowWidth": 1280,
     "windowHeight": 720,
-    "latestCompilationDirectory": "",
+    "latestCompilationDirectory": "C:\\Repo\\Personal\\Playground\\JungleFrontend\\Game",
     "maxFPS": 60,
     "minFPS": 20,
     "verticalSync": false,
@@ -648,6 +648,114 @@
           "identifier": "https://project-resources.gdevelop.io/8e8e1909-e7cd-4502-aa9d-1c2399600c71/resources/9a1fcf622c1de51d9cb08f5d2a0c81d6beb4f023e576568ead5f8f739a4cf721-ChatGPT Image Jul 9, 2025, 04_15_24 PM.png",
           "name": "cloud-project-resource"
         }
+      },
+      {
+        "file": "assets/Trophy_Idle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Idle.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/210269c05dbd0f77c102edae234bc9b136fa43b1e4b7837145d463e9f7d96646_Trophy_Idle.png",
+          "name": "Trophy_Idle.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_1.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e5535f87ec94bbd5675a85c21b5326222b6a98716376affde9be37dccab66df7_Trophy_Pressed_1.png",
+          "name": "Trophy_Pressed_1.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_2.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e5535f87ec94bbd5675a85c21b5326222b6a98716376affde9be37dccab66df7_Trophy_Pressed_2.png",
+          "name": "Trophy_Pressed_2.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_3.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e5535f87ec94bbd5675a85c21b5326222b6a98716376affde9be37dccab66df7_Trophy_Pressed_3.png",
+          "name": "Trophy_Pressed_3.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_4.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/488dc86910ab0eab2e0297381864563a189bb636b5c17ea661d0377d6f113a40_Trophy_Pressed_4.png",
+          "name": "Trophy_Pressed_4.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_5.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/210269c05dbd0f77c102edae234bc9b136fa43b1e4b7837145d463e9f7d96646_Trophy_Pressed_5.png",
+          "name": "Trophy_Pressed_5.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_6.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/210269c05dbd0f77c102edae234bc9b136fa43b1e4b7837145d463e9f7d96646_Trophy_Pressed_6.png",
+          "name": "Trophy_Pressed_6.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_7.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e028bfa643dced611129a9b72b7fe394013952b46a8833947adea351779bf4a3_Trophy_Pressed_7.png",
+          "name": "Trophy_Pressed_7.png"
+        }
+      },
+      {
+        "file": "assets/Trophy_Pressed_8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Trophy_Pressed_8.png",
+        "smoothed": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/Pixel Adventure Pack/Items/Checkpoint/e028bfa643dced611129a9b72b7fe394013952b46a8833947adea351779bf4a3_Trophy_Pressed_8.png",
+          "name": "Trophy_Pressed_8.png"
+        }
       }
     ],
     "resourceFolders": []
@@ -707,6 +815,11 @@
       "name": "NeedInventoryUpdate",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "PlayerName",
+      "type": "string",
+      "value": ""
     }
   ],
   "layouts": [
@@ -777,6 +890,14 @@
     {
       "__REFERENCE_TO_SPLIT_OBJECT": true,
       "referenceTo": "/eventsFunctionsExtensions/ysort"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/urltools"
+    },
+    {
+      "__REFERENCE_TO_SPLIT_OBJECT": true,
+      "referenceTo": "/eventsFunctionsExtensions/advancedhttp"
     }
   ],
   "externalLayouts": []
